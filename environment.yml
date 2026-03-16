@@ -1,0 +1,27 @@
+name: nlp-ml-toolkit
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn>=0.24
+  - nltk>=3.8
+  - gensim>=4.0
+  - spacy>=3.0
+  - beautifulsoup4
+  - requests
+  - networkx
+  - seaborn
+  - jupyter
+  - pip:
+    - transformers>=4.0
+    - sentence-transformers>=2.0
+    - bertopic>=0.14
+    - pyLDAvis>=3.3
+    - shap>=0.40
+    - sumy>=0.10
