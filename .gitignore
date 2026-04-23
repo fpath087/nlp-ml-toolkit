@@ -2,3 +2,4 @@ __pycache__/
 .vscode/
 *.pyc
 Code_notebook_NLTK.ipynb
+.vscode/
