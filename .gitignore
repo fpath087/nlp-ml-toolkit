@@ -1,1 +1,3 @@
-__paycache__/
+__pycache__/
+.vscode/
+*.pyc
